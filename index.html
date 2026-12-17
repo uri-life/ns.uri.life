@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>URI vocabulary · Custom emoji</title>
+<link rel="alternate" type="application/ld+json" href="/index.jsonld">
+<style>
+  :root { color-scheme: light dark; font: 112.5%/1.6 system-ui, sans-serif; }
+  body { max-width: 40rem; margin: 4rem auto; padding: 0 1.25rem; }
+  h1, h2 { line-height: 1.25; }
+  dt { font-weight: bold; }
+  dd { margin: 0 0 1rem; }
+  pre { padding: 1rem; background: color-mix(in srgb, currentColor 7%, transparent); overflow: auto; }
+  code { overflow-wrap: anywhere; }
+</style>
+<main>
+  <h1>URI vocabulary</h1>
+  <p>ActivityPub properties for custom emoji. <a href="/index.jsonld">Read the JSON-LD vocabulary</a>.</p>
+  <h2 id="brightness">Emoji brightness</h2>
+  <p><a href="https://ns.uri.life/#brightness"><code>https://ns.uri.life/#brightness</code></a></p>
+  <p>This property describes the artwork itself. A viewer can use it to improve contrast against the current background.</p>
+  <dl>
+    <dt><code>dark</code></dt><dd>The artwork is predominantly dark.</dd>
+    <dt><code>light</code></dt><dd>The artwork is predominantly light.</dd>
+    <dt><code>neutral</code></dt><dd>The artwork is classified as neither dark nor light.</dd>
+  </dl>
+  <p>Omit this property for unclassified artwork. An accepted complete emoji update without this property clears the classification. Receivers also clear it for <code>null</code> or <code>"unspecified"</code> and ignore unknown values.</p>
+  <p>Declare the property inline in the containing document. For example, a dark emoji can include this fragment.</p>
+  <pre><code>{
+  "@context": {
+    "brightness": "https://ns.uri.life/#brightness"
+  },
+  "brightness": "dark"
+}</code></pre>
+</main>
+</html>

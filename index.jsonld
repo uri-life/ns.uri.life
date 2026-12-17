@@ -1,0 +1,15 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+  },
+  "@id": "https://ns.uri.life/#brightness",
+  "@type": "rdf:Property",
+  "rdfs:label": { "@value": "Emoji brightness", "@language": "en" },
+  "rdfs:comment": {
+    "@value": "Brightness of the artwork itself. Use dark, light or neutral. Omit the property for unclassified artwork.",
+    "@language": "en"
+  },
+  "rdfs:domain": { "@id": "http://joinmastodon.org/ns#Emoji" },
+  "rdfs:range": { "@id": "http://www.w3.org/2001/XMLSchema#string" }
+}
